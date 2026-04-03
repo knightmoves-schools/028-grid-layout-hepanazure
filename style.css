@@ -2,17 +2,27 @@
 
 .first-item {
     background-color: white;
+    grid-area: header;
 }
 
 .second-item {
     background-color: white;
+    grid-area: leftNav;
 }
 
 .third-item {
     background-color: white;
+    grid-area: main;
 }
 
 .grid-container {
     padding: 10px;
     background-color: beige;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto auto;
+    grid-template-areas:
+        "header header"
+        "leftNav main";
 }
